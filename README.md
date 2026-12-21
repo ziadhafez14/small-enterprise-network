@@ -2,7 +2,7 @@
 
 A small two-site network built in Cisco Packet Tracer, covering VLANs, inter-VLAN routing, DHCP, OSPF, NAT and access control. Built while working through the Cisco CCNA (NetAcad) path.
 
-[Topology](topology.png)
+[Topology](topology.jpg)
 
 ## Devices
 
